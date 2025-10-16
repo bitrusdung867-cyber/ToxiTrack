@@ -1,4 +1,3 @@
-
 ## Overview
 
 ToxiTrack is a decentralized community hazard tracking system built on the Stacks blockchain. It enables citizens, environmental organizations, and authorities to report, verify, and track toxic waste incidents in their communities, creating a transparent and immutable record of environmental hazards.
